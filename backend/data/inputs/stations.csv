@@ -1,0 +1,7 @@
+station_id,name,short_code,platforms,is_junction,latitude,longitude
+1,Vijayawada Junction,BZA,10,true,16.5062,80.6480
+2,Guntur Junction,GNT,8,true,16.2973,80.4337
+3,Tenali Junction,TEL,5,true,16.2387,80.6441
+4,Eluru,EE,4,false,16.7107,81.0947
+5,Repalle,RPL,3,false,16.0200,80.8300
+6,Machilipatnam,MTM,4,false,16.1870,81.1380
